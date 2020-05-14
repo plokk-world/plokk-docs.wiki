@@ -2,16 +2,16 @@
 
 ### Liikmed
 
-Serveriga ühinemisel antakse mängijale liikme staatus ning luuakse talle maailm.
-Maailma loomisel võetakse arvesse registreerimisvormi andmeid ning mängijale
-antakse ligipääs tema tiimi maailmale. Juhul, kui tiimi andmed puuduvad, siis
-luuakse maailm mängija nimega, AGA antud maailmale tehakse märge, et see ei
-osale ehitusvõistlusel. Võistluse osalemiseks tuleb täita [registreerimisvorm](https://drive.google.com/open?id=1ZGONFoAgCDK2IJfl0AzsvXnEiBhGpa3N6lSE5SiNfP4).
-Registreerimisandmed kantakse serverisse üle kord päevas. Kui on soov
-erakorraliseks registreerimisandmete uuendamiseks, siis selleks tuleks pöörduda
-[Discordis](https://discord.com/invite/F44sYSH) administraatori poole.
+Serveriga ühinemisel antakse mängijale liikme staatus ning luuakse ta
+võistkonnale maailm ning antakse ligipääs võistkonna maailmale.
+Ligipääsu saamiseks ja võistluse osalemiseks tuleb täita [registreerimisvorm](https://drive.google.com/open?id=1ZGONFoAgCDK2IJfl0AzsvXnEiBhGpa3N6lSE5SiNfP4).
 
-Liige saab ehitada ainult maailmas, millele ta ligi pääseb.
+---
+
+* Liige saab ehitada ainult maailmas, millele ta ligi pääseb.
+* Globaalsesse jutuaknasse saab kirjutada, kui lisad teksti ette hüüumärgi `!'.
+
+> Näite: !See on globaalne tekst ja nähtav kõigile.
 
 * `/list` - näitab serveris olevaid mängijaid.
 * `/mvlist` - näitab maailmu, millele ta ligi pääsed.
