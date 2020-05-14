@@ -1,1 +1,1 @@
-Welcome to the plokk-docs wiki!
+Teretulemast [PLOKK](https://plokk.world) wikisse!
