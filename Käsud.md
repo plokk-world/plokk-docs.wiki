@@ -11,7 +11,7 @@ Ligipääsu saamiseks ja võistluse osalemiseks tuleb täita [registreerimisvorm
 * Liige saab ehitada ainult maailmas, millele ta ligi pääseb.
 * Globaalsesse jutuaknasse saab kirjutada, kui lisad teksti ette hüüumärgi `!'.
 
-> Näite: !See on globaalne tekst ja nähtav kõigile.
+> Näide: !See on globaalne tekst ja nähtav kõigile.
 
 * `/list` - näitab serveris olevaid mängijaid.
 * `/mvlist` - näitab maailmu, millele ta ligi pääsed.
