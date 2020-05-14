@@ -18,4 +18,6 @@ Liige saab ehitada ainult maailmas, millele ta ligi pääseb.
 * `/mvtp <maailm>` - saad ennast teleportida maailma, millele ligi pääsed.
 * `/mvspawn` - telepordib sind maailma spawni.
 * `/time`, `/day`, `/night` - saab muuta maailma aega, aga ainult enda maailmas.
+* `/w`, `/m`, `/t`, `/pm`, `/emsg`, `/epm`, `/tell`, `/etell`, `/whisper`, `/ewhisper` - privaatsõnum mängijale.
+* `/msgtoggle` - mängija privaatsõnumite sisse/välja lülitamine.
 * Lubatud [WorldEdit](https://worldedit.enginehub.org/en/latest/commands/) käsud: `//copy`, `//cut`, `//paste`, `//flip`, `//rotate`, `/clearclipboard`, `//move`, `//wand`, `/tool none (/none)`, `/tool navwand (/navwand)`, `/tool selwand (/selwand)`, `//pos1`, `//pos2`, `//hpos1`, `//hpos2`, `//chunk`, `//contract`, `//shift`, `//outset`, `//inset`, `//size`, `//expand`, `/undo`, `/redo`
