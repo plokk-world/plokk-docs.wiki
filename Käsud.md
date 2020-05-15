@@ -17,6 +17,8 @@ Ligipääsu saamiseks ja võistluse osalemiseks tuleb täita [registreerimisvorm
 * `/mvlist` - näitab maailmu, millele ta ligi pääsed.
 * `/mvtp <maailm>` - saad ennast teleportida maailma, millele ligi pääsed.
 * `/mvspawn` - telepordib sind maailma spawni.
+* `/spectator` - saad hõljuda enda maailmas ringi ja liikuda läbi plokkide.
+* `/creative` - saad tagasi minna creative režiimi.
 * `/time`, `/day`, `/night` - saab muuta maailma aega, aga ainult enda maailmas.
 * `/weather` `/rain`, `/sky`, `/storm`, `/sun` - saab muuta enda maailma ilma.
 * `/w`, `/m`, `/t`, `/pm`, `/tell`, `/whisper` - privaatsõnum mängijale.
