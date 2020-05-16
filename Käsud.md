@@ -9,7 +9,7 @@ Ligipääsu saamiseks ja võistluse osalemiseks tuleb täita [registreerimisvorm
 ---
 
 * Liige saab ehitada ainult maailmas, millele ta ligi pääseb.
-* Globaalsesse jutuaknasse saab kirjutada, kui lisad teksti ette hüüumärgi `!'.
+* Globaalsesse jutuaknasse saab kirjutada, kui lisad teksti ette hüüumärgi `!`. Globaalsed sõnumid on jutuaknas tähistatud `[~]` eesliitega.
 
 > Näide: !See on globaalne tekst ja nähtav kõigile.
 
