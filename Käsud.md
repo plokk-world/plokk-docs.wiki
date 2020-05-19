@@ -24,4 +24,5 @@ Ligipääsu saamiseks ja võistluse osalemiseks tuleb täita [registreerimisvorm
 * `/w`, `/m`, `/t`, `/pm`, `/tell`, `/whisper` - privaatsõnum mängijale.
 * `/r` - saab vastata viimasele privaatsõnumile või saata sõnumi viimasele saajale.
 * `/msgtoggle` - mängija privaatsõnumite sisse/välja lülitamine.
+* `/skull` - annab mängijale tema pea.
 * Lubatud [WorldEdit](https://worldedit.enginehub.org/en/latest/commands/) käsud: `//copy`, `//cut`, `//paste`, `//flip`, `//rotate`, `/clearclipboard`, `//move`, `//wand`, `/tool none (/none)`, `/tool navwand (/navwand)`, `/tool selwand (/selwand)`, `//pos1`, `//pos2`, `//hpos1`, `//hpos2`, `//chunk`, `//contract`, `//shift`, `//outset`, `//inset`, `//size`, `//expand`, `/undo`, `/redo`
